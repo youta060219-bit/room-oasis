@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Room Oasis（ルーム・オアシス） | あなたの部屋が極上のオアシスに</title>
+    <!-- Google Fonts から高級感のある明朝体（しっぽり明朝）と美しい欧文フォント（Cormorant Garamond）を読み込みます -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&family=Shippori+Mincho:wght@400;500;700;800&display=swap"
+        rel="stylesheet">
+    <!-- スタイルシートの読み込み（キャッシュを防ぐためにバージョンを追加しています） -->
+    <link rel="stylesheet" href="style.css?v=6">
+</head>
+
+<body>
+
+    <!-- 没入感を高めるための背景の光の揺らぎ（オーブ） -->
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-orb orb-3"></div>
+
+    <!-- 幻想的にまたたく星屑のパーティクル -->
+    <div class="stardust particle-1"></div>
+    <div class="stardust particle-2"></div>
+    <div class="stardust particle-3"></div>
+    <div class="stardust particle-4"></div>
+    <div class="stardust particle-5"></div>
+
+    <!-- ヘッダー部分 -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <span class="logo-icon">✨</span> Room Oasis
+            </div>
+            <nav class="nav">
+                <a href="#features" class="nav-link">特徴</a>
+                <a href="#pricing" class="nav-link">料金</a>
+                <a href="#signup" class="cta-small-btn">申し込む</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- メインビジュアル（ヒーローセクション） -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="hero-tagline">極上のリラクゼーション体験を、あなたの部屋に。</span>
+            <h1 class="hero-title">一瞬で、あなたの部屋が<br><span class="highlight-text">極上のオアシス</span>に。</h1>
+            <p class="hero-description">
+                忙しい毎日に、特別な休息を。美しい光と音に包まれて、まるで高級リゾートホテルで過ごす夜のような心地よさをお届けします。
+            </p>
+            <div class="hero-actions">
+                <a href="#signup" class="cta-btn pulse-animation">オアシスを体験する</a>
+            </div>
+        </div>
+        <!-- 下部へスクロールを促す矢印 -->
+        <a href="#features" class="scroll-down">
+            <span>Scroll</span>
+            <div class="arrow"></div>
+        </a>
+    </section>
+
+    <!-- 3つの特徴セクション -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">FEATURES</span>
+                <h2 class="section-title">極上の夜を演出する、3つのテクノロジー</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="features-grid">
+                <!-- 特徴 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <!-- 星空投影をイメージしたキラキラの星のSVG -->
+                        <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m11.314 11.314l.707.707M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-card-title">【01. 圧倒的没入感】</h3>
+                    <p class="feature-card-text">
+                        天井いっぱいに広がる満天の星空と静かな森
+                    </p>
+                </div>
+
+                <!-- 特徴 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <!-- 音響をイメージした波形のSVG -->
+                        <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2v20M17 5v14M22 9v6M7 7v10M2 10v4" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-card-title">【02. 科学的な癒やし】</h3>
+                    <p class="feature-card-text">
+                        脳波をリラックスさせる1/fゆらぎ音響
+                    </p>
+                </div>
+
+                <!-- 特徴 3 -->
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <!-- タイマー/睡眠をイメージした月と時計のSVG -->
+                        <svg class="feature-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M12 2A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2zm0 14V12M12 8h.01M16 12a4 4 0 0 1-4 4 4 4 0 0 1-4-4 4 4 0 0 1 4-4 4 4 0 0 1 4 4z" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-card-title">【03. ストレスフリー】</h3>
+                    <p class="feature-card-text">
+                        眠った瞬間にAIが自動で消灯・消音
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 料金プランセクション -->
+    <section id="pricing" class="pricing-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">PLAN</span>
+                <h2 class="section-title">シンプルな料金プラン</h2>
+                <div class="section-line"></div>
+                <p class="section-description">いつでもキャンセル可能。まずは1ヶ月、極上のリラックス体験を試してみませんか？</p>
+            </div>
+
+            <div class="pricing-card-wrapper">
+                <div class="pricing-card premium-badge-active">
+                    <div class="pricing-badge">RECOMMENDED</div>
+                    <h3 class="pricing-plan-name">ルーム・オアシス プラン</h3>
+                    <div class="pricing-price">
+                        <span class="currency">¥</span>
+                        <span class="amount">1,980</span>
+                        <span class="period">/ 月 (税込)</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>
+                            <svg class="check-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            すべての星空投影モード
+                        </li>
+                        <li>
+                            <svg class="check-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            ハイレゾ 1/fゆらぎ音響
+                        </li>
+                        <li>
+                            <svg class="check-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            自動オフスマートタイマー
+                        </li>
+                        <li>
+                            <svg class="check-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            デバイス本体の無料レンタル含む
+                        </li>
+                    </ul>
+                    <a href="#signup" class="pricing-btn">このプランで申し込む</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 申し込み・お問い合わせセクション -->
+    <section id="signup" class="signup-section">
+        <div class="signup-overlay"></div>
+        <div class="container signup-content">
+            <div class="section-header">
+                <span class="section-subtitle">GET STARTED</span>
+                <h2 class="section-title">極上のリラクゼーションを、今夜から。</h2>
+                <p class="section-description">以下のフォームより、簡単にお申し込みいただけます。</p>
+            </div>
+
+            <div class="form-container">
+                <form class="signup-form" onsubmit="event.preventDefault(); alert('デモ送信が完了しました！Room Oasisの世界へようこそ。');">
+                    <div class="form-group">
+                        <label for="name">お名前</label>
+                        <input type="text" id="name" required placeholder="山田 太郎">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">メールアドレス</label>
+                        <input type="email" id="email" required placeholder="your@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">ご要望・ご質問（任意）</label>
+                        <textarea id="message" rows="4" placeholder="ご質問やご要望があればご記入ください"></textarea>
+                    </div>
+                    <div class="form-microcopy">
+                        <p>※いつでもオンラインで解約可能です</p>
+                        <p>※初月無料キャンペーン適用中</p>
+                    </div>
+                    <button type="submit" class="submit-btn">今すぐ無料で体験する</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p class="footer-logo">✨ Room Oasis</p>
+            <p class="footer-copy">&copy; 2026 Room Oasis Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
